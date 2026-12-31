@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/avatar-ascii.gif" width="236" alt="Silhueta de uma pessoa feita de caracteres ASCII animados">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/avatar-ascii-static.svg">
+    <img src="./assets/avatar-ascii.svg" width="236" alt="Silhueta de uma pessoa feita de caracteres ASCII">
+  </picture>
   &emsp;&emsp;
   <img src="./assets/profile-card.svg" width="460" alt="Dourado. I am a developer focused on web application development and an enthusiast of cybersecurity. GitHub @miguelxz111. Discord dourado.wqi.">
 </p>
