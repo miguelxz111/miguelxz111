@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460" height="250" viewBox="0 0 460 250">
+<rect x="0.5" y="0.5" width="459" height="249" rx="13" fill="#09090b" stroke="#303036"/>
+<path d="M14 1H446Q459 1 459 14V35H1V14Q1 1 14 1Z" fill="#141417"/>
+<path d="M1 35.5H459" stroke="#303036"/>
+<circle cx="17" cy="18" r="3.5" fill="#e1e1e6"/>
+<circle cx="29" cy="18" r="3.5" fill="#9696a1"/>
+<circle cx="41" cy="18" r="3.5" fill="#575760"/>
+<text x="58" y="22" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" fill="#efeff2">profile_card.json</text>
+<text x="21" y="61" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a1a1ab">1</text>
+<text x="49" y="61" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#efeff2">{</tspan></text>
+<text x="21" y="84" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a1a1ab">2</text>
+<text x="49" y="84" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#a9a9b6">  &quot;name&quot;</tspan><tspan fill="#efeff2">: </tspan><tspan fill="#efeff2">&quot;Dourado&quot;</tspan><tspan fill="#efeff2">,</tspan></text>
+<text x="21" y="107" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a1a1ab">3</text>
+<text x="49" y="107" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#a9a9b6">  &quot;bio&quot;</tspan><tspan fill="#efeff2">: </tspan><tspan fill="#efeff2">&quot;I am a developer focused on web</tspan></text>
+<text x="49" y="130" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#efeff2">         </tspan><tspan fill="#efeff2">application development and an</tspan></text>
+<text x="49" y="153" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#efeff2">         </tspan><tspan fill="#efeff2">enthusiast of cybersecurity.&quot;</tspan><tspan fill="#efeff2">,</tspan></text>
+<text x="21" y="176" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a1a1ab">4</text>
+<text x="49" y="176" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#a9a9b6">  &quot;github&quot;</tspan><tspan fill="#efeff2">: </tspan><tspan fill="#efeff2">&quot;@miguelxz111&quot;</tspan><tspan fill="#efeff2">,</tspan></text>
+<text x="21" y="199" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a1a1ab">5</text>
+<text x="49" y="199" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#a9a9b6">  &quot;discord&quot;</tspan><tspan fill="#efeff2">: </tspan><tspan fill="#efeff2">&quot;dourado.wqi&quot;</tspan><tspan fill="#efeff2"></tspan></text>
+<text x="21" y="222" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a1a1ab">6</text>
+<text x="49" y="222" xml:space="preserve" font-family="Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#efeff2">}</tspan></text>
+</svg>
