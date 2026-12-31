@@ -24,7 +24,7 @@
 <h3 align="center">Tech Stack &amp; Tools</h3>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="554" alt="Front-end: HTML, CSS, JavaScript, TypeScript, React. Back-end: Node.js, Express, PostgreSQL, Python, Docker. Cibersegurança: Linux, Bash, Wireshark, OWASP. Ferramentas e IA: Git, GitHub, VS Code, Claude, ChatGPT">
+  <img src="./assets/tech-stack.svg" width="554" alt="Front-end: HTML, CSS, JavaScript, TypeScript, React. Back-end: Node.js, SQLite, PostgreSQL, Python, Docker. Cibersegurança: Linux, Bash, Wireshark, OWASP. Ferramentas e IA: Git, GitHub, VS Code, Claude, ChatGPT">
 </p>
 
 <!-- Ícones de https://iconify.design/ (coleções Logos e Simple Icons). -->
